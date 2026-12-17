@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Inquiry Form</title>
+</head>
+<body>
+    <h2>Student Inquiry</h2>
+    <form action="submitInquiry.php" method="POST">
+        <!---Text Field--->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"required><br><br>
+        <!--Password Field-->
+        <label for="password">Create a password:</label><br>
+        <input type="password" id="password" name="password"required><br><br>
+        <!--Radio Buttons-->
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="Male" name="gender" value="male"required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br><br>
+        <!--Checkboxes-->
+        <label for="courses">Interested Courses:</label><br>
+        <input type="checkbox" id="computerScience" name="courses">Computer Science<br>
+        <input type="checkbox" id="business" name="courses">Business<br>
+        <input type="checkbox" id="engineering" name="courses">Engineering<br>
+        <input type="checkbox" id="economics" name="courses">Economics<br>
+        <!--Selection Field-->
+        <label for="level">Select Your Education Level</label>
+        <select id="level" name="level" required>
+            <option value="highSchool">High School</option>
+             <option value="underGraduate">Undergraduate</option>
+              <option value="postGraduate">Postgraduate</option>
+        </select><br><br>
+        <!--Text Area-->
+        <label for="comment">Additional Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter any question or additional information here..."></textarea><br><br>
+        <!--Button Fields-->
+        <input type="submit" value="Submit Inquiry">
+        <input type="reset" value="Reset Form">
+  </form>
+</body>
+</html>
